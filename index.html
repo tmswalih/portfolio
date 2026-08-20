@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Swalih T - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Background Decor (Fuzzy Glow Orbs) -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-wrapper">
+        <nav class="navbar container">
+            <div class="nav-brand">
+                <a href="#home" class="logo">Swalih<span>.</span></a>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Switch -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <!-- Mobile Navigation Toggle Menu Button -->
+                <button class="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Welcome to my space</span>
+                <h1 class="hero-title">Hi, I'm <span class="accent-text">Mohammed Swalih T</span></h1>
+                <h3 style="font-weight: 600; color: var(--text-secondary); margin-top: -0.5rem;">Professional Title: <span style="color: var(--text-primary);">B.Tech IT Student</span></h3>
+                <p class="hero-desc">
+                    I am a B.Tech Information Technology student passionate about web development, problem-solving, and software development.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual" style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center; align-items: center;">
+                <div class="hero-avatar-wrapper">
+                    <img src="pic.png" alt="Mohammed Swalih T Avatar" class="hero-avatar">
+                </div>
+                <div class="visual-card" style="max-width: 380px;">
+                    <div class="visual-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="visual-body">
+                        <pre><code><span class="keyword">const</span> developer = {
+  name: <span class="string">'Mohammed Swalih T'</span>,
+  title: <span class="string">'B.Tech IT Student'</span>,
+  languages: [<span class="string">'C'</span>, <span class="string">'C++'</span>, <span class="string">'Python'</span>, <span class="string">'JavaScript'</span>],
+  tech: [<span class="string">'React'</span>, <span class="string">'Node.js'</span>, <span class="string">'Express'</span>, <span class="string">'MySQL'</span>, <span class="string">'MongoDB'</span>],
+  passionate: <span class="boolean">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section container">
+            <div class="section-header">
+                <span class="section-tag">Biography</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-info">
+                    <p class="paragraph">
+                        I am a B.Tech Information Technology student passionate about web development, problem-solving, and software development. I have experience working with technologies such as C++, Python, JavaScript, React, Node.js, Express, MySQL, and MongoDB.
+                    </p>
+                    <p class="paragraph">
+                        I enjoy building practical projects and continuously improving my skills in Data Structures and Algorithms and full-stack development.
+                    </p>
+                </div>
+                
+                <div class="about-cards">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-graduation-cap icon-accent"></i>
+                        <h4>B.Tech IT Student</h4>
+                        <p>School of Engineering, CUSAT, Kochi</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-laptop-code icon-accent"></i>
+                        <h4>Full-Stack & DSA</h4>
+                        <p>Building practical web projects and advancing skills in Data Structures and Algorithms.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section container">
+            <div class="section-header">
+                <span class="section-tag">Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="education-timeline">
+                <div class="education-card">
+                    <i class="fa-solid fa-university edu-icon"></i>
+                    <span class="edu-badge">Undergraduate</span>
+                    <h3>B-Tech</h3>
+                    <p><strong>School of Engineering, CUSAT, Kochi</strong></p>
+                </div>
+
+                <div class="education-card">
+                    <i class="fa-solid fa-school edu-icon"></i>
+                    <span class="edu-badge">Higher Secondary</span>
+                    <h3>HSS</h3>
+                    <p><strong>Markaz EM HSS, Kozhikode</strong></p>
+                </div>
+
+                <div class="education-card">
+                    <i class="fa-solid fa-book-open edu-icon"></i>
+                    <span class="edu-badge">High School</span>
+                    <h3>UP and HS</h3>
+                    <p><strong>AKMHSS Kottoor, Kottakkal</strong></p>
+                </div>
+
+                <div class="education-card">
+                    <i class="fa-solid fa-child edu-icon"></i>
+                    <span class="edu-badge">Primary School</span>
+                    <h3>Lower Primary</h3>
+                    <p><strong>AMLPS Thozhannur East, Randathani</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills and Interests Section -->
+        <section id="skills" class="skills-section container">
+            <div class="section-header">
+                <span class="section-tag">Expertise</span>
+                <h2 class="section-title">Skills</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skills (Unordered List) -->
+                <div class="skills-col">
+                    <div class="col-head">
+                        <i class="fa-solid fa-code col-icon"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <p class="col-desc">Programming languages specified in my profile:</p>
+                    <ul class="skills-list">
+                        <li>
+                            <div class="skill-name">
+                                <span>C</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 88%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name">
+                                <span>C++</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 92%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name">
+                                <span>Python</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-name">
+                                <span>JavaScript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Web Technologies & Focus -->
+                <div class="interests-col">
+                    <div class="col-head">
+                        <i class="fa-solid fa-layer-group col-icon"></i>
+                        <h3>Technologies & Frameworks</h3>
+                    </div>
+                    <p class="col-desc">Key stack & domain focus areas:</p>
+                    <ol class="interests-list">
+                        <li>
+                            <div class="interest-item">
+                                <span class="list-num">01</span>
+                                <div class="interest-info">
+                                    <h4>Full-Stack Web Development</h4>
+                                    <p>React, Node.js, Express, MySQL, and MongoDB for full-stack engineering.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="interest-item">
+                                <span class="list-num">02</span>
+                                <div class="interest-info">
+                                    <h4>Data Structures and Algorithms</h4>
+                                    <p>Solving core algorithmic problems and writing efficient code.</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="interest-item">
+                                <span class="list-num">03</span>
+                                <div class="interest-info">
+                                    <h4>Web Applications & Databases</h4>
+                                    <p>Designing database schemas (MySQL, MongoDB) and building backend APIs.</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section container">
+            <div class="section-header">
+                <span class="section-tag">Showcase</span>
+                <h2 class="section-title">Projects</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project: Bloodlink -->
+                <article class="project-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB/MySQL</span>
+                            </div>
+                        </div>
+                        <div class="placeholder-img pt-1">
+                            <i class="fa-solid fa-hand-holding-droplet project-icon" style="color: #ef4444;"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bloodlink</h3>
+                        <p class="project-description">
+                            A centralized blood donation managment system connects between donor and hospitals.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/tmswalih/Bloodlink" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <i class="fa-brands fa-github"></i> Github link:- https://github.com/tmswalih/Bloodlink
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Information Section -->
+        <section id="contact" class="contact-section container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Contact Section</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-col">
+                    <h3>Contact Information</h3>
+                    <p class="contact-subtext">Feel free to get in touch with me via email or social links below:</p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:tmswalih953@gmail.com" class="contact-method-card">
+                            <div class="contact-icon-wrapper">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-method-text">
+                                <span>Email</span>
+                                <p>tmswalih953@gmail.com</p>
+                            </div>
+                        </a>
+                        
+                        <div class="contact-socials-wrapper">
+                            <span>Social Profiles</span>
+                            <div class="social-links">
+                                <a href="https://github.com/tmswalih" target="_blank" rel="noopener noreferrer" class="social-link" title="Github">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/swalih" target="_blank" rel="noopener noreferrer" class="social-link" title="Linkdin">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-col">
+                    <form id="portfolio-contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Hi Mohammed Swalih, I would love to connect..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div id="form-feedback" class="form-feedback-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Mohammed Swalih T. All rights reserved.</p>
+            <a href="#home" class="scroll-top-btn" aria-label="Scroll to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Code -->
+    <script src="script.js"></script>
+</body>
+</html>

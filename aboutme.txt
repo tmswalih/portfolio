@@ -1,0 +1,26 @@
+Full Name:Mohammed Swalih T
+Professional title: B.Tech IT Student
+
+Professional photo: in image.svg
+
+About me:-I am a B.Tech Information Technology student passionate about web development, problem-solving, and software development. I have experience working with technologies such as C++, JavaScript, React, Node.js, Express, MySQL, and MongoDB. I enjoy building practical projects and continuously improving my skills in Data Structures and Algorithms and full-stack development.
+
+Education:-
+
+Lower Primary: AMLPS Thozhannur East,Randathani
+UP and HS :AKMHSS Kottoor,Kottakkal
+HSS:Markaz EM HSS,Kozhikode
+B-Tech: School of Engineering, CUSAT,Kochi
+
+Programming Languages:-
+C
+C++
+Python
+JavaScript
+
+
+Contact Section:-
+
+Email:- tmswalih953@gmail.com
+Linkdin:-https://linkedin.com/in/swalih
+Github:-https://github.com/tmswalih
